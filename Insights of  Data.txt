@@ -1,0 +1,7 @@
+Insights of  Data	
+	
+1	Technology category generates the highest total Sales
+2	West region is contributing the largest share of revenue
+3	Office supplies has low profitability
+4	Consumer segment generates more sales than the other segments
+5	Category and Region are key drivers of revenue
